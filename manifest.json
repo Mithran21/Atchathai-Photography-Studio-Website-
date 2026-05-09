@@ -1,0 +1,18 @@
+{
+  "name": "Atchathai Photography In",
+  "short_name": "Atchathai In",
+  "description": "Premium Photo & Video Studio in Coimbatore",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e27",
+  "theme_color": "#0a0e27",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230a0e27' width='100' height='100'/><text y='70' x='50' text-anchor='middle' font-size='60'>📸</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
